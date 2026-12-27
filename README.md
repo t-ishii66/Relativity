@@ -5,7 +5,7 @@ keywords: "relativity, special relativity, general relativity, Einstein, time di
 permalink: /
 ---
 
-![Illustration of thought experiments in special and general relativity](images/github-top.png)
+![Illustration of thought experiments in special and general relativity](images/github-top.jpg)
 
 # Making Sense of Relativity
 
@@ -57,9 +57,9 @@ The documents are intended to be read in the following order.
 
 A short coffee-break comic corner.
 
-- Comic 1: [manga-1.png](./images/manga-1.png)
-- Comic 2: [manga-2.png](./images/manga-2.png)
-- Comic 3: [manga-3.png](./images/manga-3.png)
+- Comic 1: [manga-1.jpg](./images/manga-1.jpg)
+- Comic 2: [manga-2.jpg](./images/manga-2.jpg)
+- Comic 3: [manga-3.jpg](./images/manga-3.jpg)
 
 ## Contact
 

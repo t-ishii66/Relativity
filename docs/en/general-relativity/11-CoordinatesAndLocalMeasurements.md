@@ -111,7 +111,7 @@ $$
 
 $W$, like $w$, has units of distance, and at the starting point its markings are matched to the increment of the proper time on Bob’s clock.
 
-![Alice standing on a platform in an experimental tower at night and Bob beginning free fall beside her, each holding a clock and looking at the other](../../../images/general-relativity/11/alice-bob-drop-tower.png)
+![Alice standing on a platform in an experimental tower at night and Bob beginning free fall beside her, each holding a clock and looking at the other](../../../images/general-relativity/11/alice-bob-drop-tower.jpg)
 
 *Alice supported by a platform and Bob in free fall. The clocks they each carry record their respective proper times. The illustration shows them after the fall has begun.*
 
@@ -173,7 +173,7 @@ Bob: “That’s right. The clock in your hand records proper time. We are compa
 
 ## A Ruler Placed at That Location
 
-![Alice and Bob discussing the markings of a ruler placed against a concentric-coordinate diagram spread across an observatory floor](../../../images/general-relativity/11/alice-bob-coordinate-ruler.png)
+![Alice and Bob discussing the markings of a ruler placed against a concentric-coordinate diagram spread across an observatory floor](../../../images/general-relativity/11/alice-bob-coordinate-ruler.jpg)
 
 *Alice and Bob comparing the coordinate diagram with a ruler. Can a length measured on paper be used directly as a measurement in spacetime?*
 

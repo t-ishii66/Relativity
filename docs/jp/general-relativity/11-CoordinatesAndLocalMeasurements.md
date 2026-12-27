@@ -115,7 +115,7 @@ $$
 
 である。 $W$ も、 $w$ と同じく距離の単位を持ち、出発点では Bob の時計の固有時の増分に合わせた目盛りである。
 
-![夜の実験塔で、足場に静止するAliceと隣で自由落下するBobが、それぞれ手元の時計を持って見つめ合う](../../../images/general-relativity/11/alice-bob-drop-tower.png)
+![夜の実験塔で、足場に静止するAliceと隣で自由落下するBobが、それぞれ手元の時計を持って見つめ合う](../../../images/general-relativity/11/alice-bob-drop-tower.jpg)
 
 *足場に支えられる Alice と、自由落下する Bob。それぞれが持つ時計は、それぞれの固有時を刻む。図は落下を始めた後の様子を描いている。*
 
@@ -179,7 +179,7 @@ Bob「そう。手元の時計は固有時を刻む。その読みと、共通�
 
 ## その場所に置いた物差し
 
-![天文台の床に広げた同心円の座標図に物差しを当て、目盛りについて話し合うAliceとBob](../../../images/general-relativity/11/alice-bob-coordinate-ruler.png)
+![天文台の床に広げた同心円の座標図に物差しを当て、目盛りについて話し合うAliceとBob](../../../images/general-relativity/11/alice-bob-coordinate-ruler.jpg)
 
 *座標図と物差しを見比べる Alice と Bob。紙の上で測った長さを、そのまま時空での測定値として使えるだろうか。*
 

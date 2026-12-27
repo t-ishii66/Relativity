@@ -16,7 +16,7 @@ Alice「それなら、二人の記録を結びつける規則があるはずだ
 
 ---
 
-![](../../images/lorentz-train-ball.png)
+![](../../images/lorentz-train-ball.jpg)
 
 *ホームの Alice と、走る電車の中でボールを投げる Bob*
 
@@ -81,7 +81,7 @@ $$
 
 私たちが知りたいのは、 $(t_{A},x_{A})$ と $(t_{B},x_{B})$ を結びつける規則である。
 
-![](../../images/lorentz-two-frames.png)
+![](../../images/lorentz-two-frames.jpg)
 
 *同じイベントをそれぞれの座標で記録する Alice と Bob*
 
@@ -131,7 +131,7 @@ Alice「それなら、二人の時間がいつでも同じだ、という考え
 
 ---
 
-![](../../images/lorentz-light-speed.png)
+![](../../images/lorentz-light-speed.jpg)
 
 *Alice が測っても Bob が測っても、光速は同じ* $c$
 
@@ -414,7 +414,7 @@ Bob「それぞれの時間と空間は違っても、時空間隔について�
 
 ---
 
-![](../../images/lorentz-invariant-interval.png)
+![](../../images/lorentz-invariant-interval.jpg)
 
 *異なる座標で計算しても、二つのイベントの時空間隔は同じ*
 
@@ -564,6 +564,6 @@ Alice「そうなんだー。」
 
 ---
 
-![](../../images/lorentz-conclusion.png)
+![](../../images/lorentz-conclusion.jpg)
 
 *特殊相対論の話は、ひとまずここまで*

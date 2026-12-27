@@ -735,7 +735,7 @@ $$
 
 である。
 
-![球面上の微小な移動を、極角方向と方位角方向に分けた図](../../../images/general-relativity/07/sphere-line-element.png)
+![球面上の微小な移動を、極角方向と方位角方向に分けた図](../../../images/general-relativity/07/sphere-line-element.jpg)
 
 計量成分は、
 

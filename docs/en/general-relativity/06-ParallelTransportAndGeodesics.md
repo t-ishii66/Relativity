@@ -469,7 +469,7 @@ First, consider an arrow drawn on a flat sheet of paper. Slide the arrow to anot
 
 The arrow’s location changes, but the direction and length of the arrow itself do not. “Moving” and “the arrow itself changing” are different things.
 
-![Alice and Bob excitedly notice that an arrow can be slid across a garden table while keeping its direction and length even though its location changes](../../../images/general-relativity/06/parallel-transport-in-garden.png)
+![Alice and Bob excitedly notice that an arrow can be slid across a garden table while keeping its direction and length even though its location changes](../../../images/general-relativity/06/parallel-transport-in-garden.jpg)
 
 How can we express “the arrow itself has not changed” using components?
 
@@ -870,7 +870,7 @@ $$
 
 Even for a straight line on the same plane, $r$ and $\theta$ do not necessarily change at constant rates in polar coordinates. The terms containing Christoffel symbols account for changes in the coordinate basis.
 
-![Alice and Bob discover, while looking at a straight line crossing the polar-coordinate markings drawn on a table by the sea, that the path remains straight](../../../images/general-relativity/06/straight-path-in-polar-coordinates.png)
+![Alice and Bob discover, while looking at a straight line crossing the polar-coordinate markings drawn on a table by the sea, that the path remains straight](../../../images/general-relativity/06/straight-path-in-polar-coordinates.jpg)
 
 ## A Radial Straight Line
 
@@ -965,7 +965,7 @@ $$
 
 From coordinates on the ground, the spatial coordinates of an object in free fall appear to accelerate.
 
-![Alice and Bob eagerly observe a ball falling in an orchard and notice that the spacing between its falling positions grows over time](../../../images/general-relativity/06/free-fall-in-orchard.png)
+![Alice and Bob eagerly observe a ball falling in an orchard and notice that the spacing between its falling positions grows over time](../../../images/general-relativity/06/free-fall-in-orchard.jpg)
 
 But in general relativity, rather than thinking that a force called gravity acts on an object and bends its path, we think of the object as moving as straight as possible through spacetime.
 

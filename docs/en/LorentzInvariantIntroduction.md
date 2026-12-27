@@ -16,7 +16,7 @@ Alice: “Then there must be some rule that connects our two records, right?”
 
 ---
 
-![](../../images/lorentz-train-ball.png)
+![](../../images/lorentz-train-ball.jpg)
 
 *Alice on the platform and Bob throwing a ball inside the moving train*
 
@@ -75,7 +75,7 @@ We also assume that the origins of the two coordinate systems coincide when $t_{
 
 What we want to find is the rule that connects $(t_{A},x_{A})$ and $(t_{B},x_{B})$.
 
-![](../../images/lorentz-two-frames.png)
+![](../../images/lorentz-two-frames.jpg)
 
 *Alice and Bob recording the same event in their respective coordinates*
 
@@ -123,7 +123,7 @@ Alice: “Then perhaps we have to question the idea that time is always the same
 
 ---
 
-![](../../images/lorentz-light-speed.png)
+![](../../images/lorentz-light-speed.jpg)
 
 *Whether measured by Alice or Bob, the speed of light is the same value* $c$
 
@@ -396,7 +396,7 @@ Bob: “Even though our individual times and spatial coordinates are different, 
 
 ---
 
-![](../../images/lorentz-invariant-interval.png)
+![](../../images/lorentz-invariant-interval.jpg)
 
 *The spacetime interval between two events is the same even when calculated using different coordinates*
 
@@ -544,6 +544,6 @@ Alice: “Oh, I see.”
 
 ---
 
-![](../../images/lorentz-conclusion.png)
+![](../../images/lorentz-conclusion.jpg)
 
 *For now, this is where our discussion of special relativity ends*

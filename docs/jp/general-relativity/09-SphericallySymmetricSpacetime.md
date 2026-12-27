@@ -24,7 +24,7 @@ Bob「まず、どんな時空を探しているかを決めよう。丸い星�
 
 ## 十個の成分から出発する
 
-![天文台で丸い星の模型を眺め、向きを変えても同じ形に見えることを確かめるAliceとBob](../../../images/general-relativity/09/alice-bob-spherical-symmetry.png)
+![天文台で丸い星の模型を眺め、向きを変えても同じ形に見えることを確かめるAliceとBob](../../../images/general-relativity/09/alice-bob-spherical-symmetry.jpg)
 
 球対称な状況には、二つの角度を使うと便利である。時間座標を $w=ct$、球面を区別する座標を $u$、角度を $\theta,\phi$ としよう。
 
@@ -187,7 +187,7 @@ $$
 
 ## 角度方向の計量を決める
 
-![球面模型の一点に置いた接平面上で矢印を回し、二方向の関係を確かめるAliceとBob](../../../images/general-relativity/09/alice-bob-tangent-rotation.png)
+![球面模型の一点に置いた接平面上で矢印を回し、二方向の関係を確かめるAliceとBob](../../../images/general-relativity/09/alice-bob-tangent-rotation.jpg)
 
 第7章で使った、半径 $a$ の球面の線素は、
 
@@ -328,7 +328,7 @@ $$
 
 ## 球面の面積で半径を決める
 
-![緯線と経線で区切った球面模型を使い、小区画の二辺と面積を調べるAliceとBob](../../../images/general-relativity/09/alice-bob-sphere-area.png)
+![緯線と経線で区切った球面模型を使い、小区画の二辺と面積を調べるAliceとBob](../../../images/general-relativity/09/alice-bob-sphere-area.jpg)
 
 まず、一つの球面の面積を求めよう。いまの $u$ は球面を区別する目印であり、その値だけでは球面の面積は分からない。一方、計量は、角度座標の微小な差 $d\theta,d\phi$ を、球面に沿って実際に測る長さへ結びつける。したがって、計量を使えば、球面を細かく区切った小区画の辺の長さが分かり、その面積を足して球面全体の面積を求められる。
 
@@ -432,7 +432,7 @@ $$
 
 ## r は中心から測った距離とは限らない
 
-![同心円を描いた図と物差し・時計を並べ、座標の目盛りと実際の測定の違いを話し合うAliceとBob](../../../images/general-relativity/09/alice-bob-coordinates-measurement.png)
+![同心円を描いた図と物差し・時計を並べ、座標の目盛りと実際の測定の違いを話し合うAliceとBob](../../../images/general-relativity/09/alice-bob-coordinates-measurement.jpg)
 
 ここで導入した $r$ は、時空の出来事を図に描くための座標として使う。図を描くキャンバスを思い浮かべると、 $r$ は「どの球面か」を指定する目盛りである。さらに $\theta,\phi$ でその球面上の位置を指定し、 $w$ で時刻を指定すれば、キャンバス上に一つの出来事に対応する点を付けられる。
 

@@ -1,4 +1,4 @@
-![](../../images/book-cover3-title.png)
+![](../../images/book-cover3-title.jpg)
 
 # Making Sense of Relativity
 
@@ -55,7 +55,7 @@ Let’s begin!
 
 ### Alice
 
-![](../../images/Alice-icon.png)
+![](../../images/Alice-icon.jpg)
 
 Personality: Very curious and quick to say what is on her mind. Does not let things go until they make sense to her.
 
@@ -65,7 +65,7 @@ Likes: Strawberry milk, blue ribbons, mysterious stories.
 
 ### Bob
 
-![](../../images/Bob-icon.png)
+![](../../images/Bob-icon.jpg)
 
 Personality: Calm and a little pedantic. The type who observes first rather than jumping to a conclusion without thinking.
 
@@ -75,7 +75,7 @@ Likes: Hamburgers, toolboxes, new notebooks.
 
 ### Charlie
 
-![](../../images/Charlie-icon.png)
+![](../../images/Charlie-icon.jpg)
 
 Personality: Seems easygoing, but is surprisingly perceptive. Good at seeing the big picture from a distance.
 
@@ -151,7 +151,7 @@ $$
 t_B = \frac{t_A - Vx_A/c^2}{\sqrt{1-(V/c)^2}}
 $$
 
-![](../../images/lorentz.png)
+![](../../images/lorentz.jpg)
 
 ---
 
@@ -178,11 +178,11 @@ That is the whole setup.
 
 Clocks are densely distributed throughout SA and fixed to its coordinate grid (the square clocks in the figures). These clocks keep coordinate time. Let us call them coordinate clocks. Coordinate time is the time shown by clocks fixed to the coordinate grid in this way. Whenever coordinate time is mentioned, think of the readings on these square clocks.
 
-![](../../images/image1.png)
+![](../../images/image1.jpg)
 
 Alice carries a clock, which keeps her proper time. Proper time is defined as the time shown by a clock attached to an object. In the figures, it is drawn as a round clock (a proper clock). Alice herself is not drawn, but please think of the round clock as Alice.
 
-![](../../images/image2.png)
+![](../../images/image2.jpg)
 
 There is no particular difference in how coordinate clocks and proper clocks are manufactured. The same manufacturer produces them to the same accuracy. Only their shapes differ.
 
@@ -198,11 +198,11 @@ Similarly, we multiply the reading on a proper-time clock by $c$ and call the re
 
 SB moves at velocity $V$ relative to SA. Alice is at rest in SA, and her proper time $\tau_A$ and the coordinate time $w_A$ are synchronized, so of course $\tau_A=w_A$. Every coordinate clock shows the same time. The same applies to SB, where Bob is, so $\tau_B=w_B$. With all this in mind, let us begin our investigation.
 
-![](../../images/image3.png)
+![](../../images/image3.jpg)
 
 *Figure 1.1 (SA view): Proper clock and coordinate clocks*
 
-![](../../images/image4.png)
+![](../../images/image4.jpg)
 
 *Figure 1.2 (SA view): Relationship between SA and SB (conceptual)*
 
@@ -212,9 +212,9 @@ Alice: “So the round one is proper time and the square one is coordinate time?
 
 ---
 
-![](../../images/Alice-clock.png)
+![](../../images/Alice-clock.jpg)
 
-![](../../images/Bob-clock2.png)
+![](../../images/Bob-clock2.jpg)
 
 ### How Clocks Tick
 
@@ -224,7 +224,7 @@ As Bob moves, he passes points P and Q in SA. When we consider his passage throu
 
 The table below shows the relationship between the coordinate clocks at P and Q and Bob’s proper clock.
 
-![](../../images/image5.png)
+![](../../images/image5.jpg)
 
 *Figure 1.3 (SA view): Bob’s proper clock and SA coordinate clocks*
 
@@ -254,7 +254,7 @@ $$
 
 This quantity is Lorentz invariant (derivation in Appendix A).
 
-![](../../images/Alice-Bob-ds2-annotated.png)
+![](../../images/Alice-Bob-ds2-annotated.jpg)
 
 In Bob’s own frame, Bob is at rest so $dx_B=0$, hence
 
@@ -294,7 +294,7 @@ Alice: “Bob’s clock is ticking slowly. It must be broken.”
 
 ---
 
-![](../../images/image6.png)
+![](../../images/image6.jpg)
 
 *Figure 1.4 (SA view): Proper-time interval vs coordinate-time interval*
 
@@ -309,7 +309,7 @@ Alice did not know it, but Bob had been observing the rate of Alice’s proper c
 
 Well, we have simply swapped their roles, so it is only natural that Bob makes the same claim about Alice’s clock.
 
-![](../../images/Alice-Bob-compare.png)
+![](../../images/Alice-Bob-compare.jpg)
 
 ---
 
@@ -331,19 +331,19 @@ when compared at the same SA time.
 
 Let us consider how the SB coordinate clocks observe Alice’s proper clock.
 
-![](../../images/image8.png)
+![](../../images/image8.jpg)
 
 *Figure 1.5 (SA view): SB coordinate clocks from SA*
 
 Suppose that, as shown in the figure, the leading SB clock and Alice’s clock happen to both show 12 o’clock.
 
-![](../../images/image9.png)
+![](../../images/image9.jpg)
 
 *Figure 1.6 (SA view): Rightmost SB clock happens to match Alice at one event*
 
 After a little time has passed, the picture will look like this.
 
-![](../../images/image10.png)
+![](../../images/image10.jpg)
 
 *Figure 1.7 (SA view): The second SB coordinate clock observes Alice’s proper clock*
 
@@ -355,7 +355,7 @@ When Alice passes in front of the rightmost SB clock, that SB clock and Alice’
 
 When we compare multiple SB coordinate clocks with an SA proper clock (Alice's clock, or any single SA coordinate clock treated as a proper clock), SA proper time still appears to run slower. Both Alice's and Bob's claims turn out to be correct. In special relativity, comparing one proper clock against two coordinate clocks leads to this seemingly strange result. But there is no contradiction.
 
-![](../../images/image11-en.png)
+![](../../images/image11-en.jpg)
 
 *Figure 1.8: Alice's clock seen via multiple SB coordinate clocks*
 
@@ -375,19 +375,19 @@ This time, let us measure from SA the length of a rod at rest in SB. Measuring l
 
 Suppose that, observing from SA, we identify the two ends as points P and Q (both are points in SA).
 
-![](../../images/image12.png)
+![](../../images/image12.jpg)
 
 *Figure 1.9 (SA view): SA measuring a rod at rest in SB*
 
 What does this measurement in SA look like from SB? From here on, let us draw the figures from SB’s viewpoint. Seen from SB, it appears that SA identified point Q as the rod’s front end when the front end reached Q. The SA coordinate clock at Q (point Q in Figure 1.10) read 12 o’clock.
 
-![](../../images/image33.png)
+![](../../images/image33.jpg)
 
 *Figure 1.10 (SB view): SA identifies the position of the front end of the rod at rest in SB*
 
 Strangely, however, there was no sign of measuring the position of the rear end. Looking over at the rear end, we find that the coordinate clock at the corresponding point X in SA is far behind and has not yet reached 12 o’clock.
 
-![](../../images/image34.png)
+![](../../images/image34.jpg)
 
 *Figure 1.11 (SB view): SA identifies the position of the rear end of the rod at rest in SB*
 
@@ -395,7 +395,7 @@ Eventually the rear endpoint reaches point P, and at that moment the SA clock at
 
 Alice gets excited and says that the rod became shorter. For Alice, this is a correct length measurement because the positions of both ends of the rod were identified simultaneously in SA. From Bob’s point of view, however, those two measurement events are not simultaneous. Therefore, the result cannot be called the length of the rod in Bob’s frame.
 
-![](../../images/Alice-measure-pole.png)
+![](../../images/Alice-measure-pole.jpg)
 
 ---
 
@@ -407,13 +407,13 @@ Conversely, what happens when SB measures the distance $\overline{PQ}$ in SA?
 
 Of course, the positions of P and Q must be identified “simultaneously” in SB. Suppose the measurements are made when the coordinate clock hands point straight down. Let us return to SA’s viewpoint. First, the SB coordinate clock corresponding to P identifies its position.
 
-![](../../images/image15.png)
+![](../../images/image15.jpg)
 
 *Figure 1.12 (SA view): SB identifies P*
 
 However, the hand of the coordinate clock that measures Q is not yet pointing straight down. Only after a little time has passed is Q finally identified.
 
-![](../../images/image16.png)
+![](../../images/image16.jpg)
 
 *Figure 1.13 (SA view): SB measures the position of Q*
 
@@ -423,7 +423,7 @@ In this way, when SB measures a length in SA, it also measures it as shorter. In
 
 Consider an astronaut in a uniformly accelerating rocket, holding an apple. Throw the apple, and inside the rocket it appears to follow a curved trajectory.
 
-![](../../images/Charlie-rocket.png)
+![](../../images/Charlie-rocket.jpg)
 
 *Apple in an accelerating rocket*
 
@@ -439,7 +439,7 @@ In the rocket, acceleration points in one direction, whereas gravity points towa
 
 Trying to build one coordinate system where every point on Earth’s surface is “accelerating upward” becomes difficult. Einstein resolved this by introducing Riemannian geometry into physics.
 
-![](../../images/Charlie-apple.png)
+![](../../images/Charlie-apple.jpg)
 
 *The parabolic path in ground coordinates and the free-fall geodesic through spacetime*
 
@@ -456,7 +456,7 @@ Alice and Charlie each carry a clock and can measure their proper time whenever 
 | Alice | At rest on the roof of a building on the body’s surface, at $r_A$ from its center. Feels strong gravity. |
 | Charlie | Observes Alice from infinitely far away from the body. Is in a true inertial frame and feels no gravity. His distance from the body’s center is $r_C$, which is almost infinite. |
 
-<img src="../../images/Alice-Charlie-earth.png" width="300" alt="Alice near the massive body and Charlie far away">
+<img src="../../images/Alice-Charlie-earth.jpg" width="300" alt="Alice near the massive body and Charlie far away">
 
 ### Metric
 
@@ -723,7 +723,7 @@ So for the same coordinate increment $dw$, Alice’s proper-time increment is sm
 
 In other words, for proper-time flow (the clocks they carry), Alice ticks slower than Charlie.
 
-![](../../images/Alice-Charlie-agree.png)
+![](../../images/Alice-Charlie-agree.jpg)
 
 ---
 
@@ -753,7 +753,7 @@ $$
 
 Suppose Alice counts $N$ oscillations during $d\tau_A$. Charlie receives the same $N$ oscillations during $d\tau_C$. The oscillation count is unchanged, but it is spread over a longer reception time, so Charlie observes a lower frequency.
 
-![](../../images/Alice-Charlie-laser.png)
+![](../../images/Alice-Charlie-laser.jpg)
 
 ### Proper Length and Coordinate Length
 
@@ -817,7 +817,7 @@ For example, suppose a rod is $10\thinspace\mathrm{m}$ long in an inertial frame
 
 However, it seems better to regard the length at $r_A$ as a value on the canvas, rather than attaching further meaning to it as length itself. The rod becomes shorter on the canvas—but has it really become shorter? If we go there to check, we always measure just $10\thinspace\mathrm{m}$.
 
-![](../../images/Alice-clock-measure.png)
+![](../../images/Alice-clock-measure.jpg)
 
 ### Speed of Light in a Gravitational Field
 
@@ -874,7 +874,7 @@ $$
 
 Thus Alice also observes light speed $c$ locally.
 
-![](../../images/speed_of_light.png)
+![](../../images/speed_of_light.jpg)
 
 ### Coordinate Systems as a Canvas
 
@@ -898,7 +898,7 @@ Therefore, rather than staring at the literal curve drawn in $w-r$, it is better
 
 Near Charlie, observation is performed in Charlie’s proper time/length, and there those coincide with $w,r$. So the trajectory computed on the canvas is observed directly there (near Charlie).
 
-![](../../images/Alice-Charlie-massive.png)
+![](../../images/Alice-Charlie-massive.jpg)
 
 *Figure 2.1: The light trajectory drawn on the coordinate canvas*
 
@@ -976,7 +976,7 @@ $$
 
 This conclusion is under the condition that Alice and Bob are compared at nearly the same $r$.
 
-![](../../images/Alice-Bob-fall.png)
+![](../../images/Alice-Bob-fall.jpg)
 
 ---
 
@@ -1040,7 +1040,7 @@ $$
 
 correspondingly approaches zero as $r\to a$.
 
-![](../../images/Bob-falling.png)
+![](../../images/Bob-falling.jpg)
 
 ---
 
@@ -1078,7 +1078,7 @@ Therefore, when Bob and Charlie reunite at the same place and compare their cloc
 
 In general, we cannot say that the delay is exactly twice as large simply because this is a round trip. The size of the difference depends on where Bob turns around and how his velocity changes throughout the journey. What matters is that Bob’s clock continues to run more slowly even as he reverses direction and returns.
 
-![](../../images/compare-clocks.png)
+![](../../images/compare-clocks.jpg)
 
 ---
 
@@ -1142,7 +1142,7 @@ At this point, it begins to seem that our earlier way of thinking may have been 
 
 If we place an experiment anywhere and observe, instruments always measure values based on local proper time and proper length. So transforming to a local $\eta_{\mu\nu}$ coordinate is exactly the transformation that tells us what a local measurement at that place records.
 
-![](../../images/resolving-problems.png)
+![](../../images/resolving-problems.jpg)
 
 ### Interferometer Thought Experiment
 
@@ -1168,7 +1168,7 @@ What if the gravitational influence comes not from a celestial body, but from a 
 
 If changes in the metric alter the optical path length, then conversely we can detect such metric changes by observing those shifts.
 
-![](../../images/metric-tensor.png)
+![](../../images/metric-tensor.jpg)
 
 ## Appendix
 
@@ -1225,15 +1225,15 @@ A Minkowski diagram makes this situation easy to understand. When drawn using SA
 
 Looking at it this way, the diagrams we have been drawing of SA and SB overlapping, viewed from SA, were actually diagrams showing the events $e_1,e_2,e_3$ side by side.
 
-![](../../images/image30.png)
+![](../../images/image30.jpg)
 
 *Figure 3.1: Minkowski diagram, viewed from SA. Consider the three events* $e_1,e_2,e_3$, *which are simultaneous in SA.*
 
-![](../../images/image31.png)
+![](../../images/image31.jpg)
 
 *Figure 3.2 (SA view): Consider three spacetime events,* $e_1,e_2,e_3$. *Event* $e_1$ *is the instant when XB1 and XA1 coincide.*
 
-![](../../images/image32.png)
+![](../../images/image32.jpg)
 
 *Figure 3.3 (SA view): Examining the SB times of the three events. The SB time WB3 of event* $e_3$ *is ahead of the SB time WB2 of event* $e_2$.
 
@@ -1359,11 +1359,11 @@ $$
 
 So SA sees the rod contracted by this factor.
 
-![](../../images/image33.png)
+![](../../images/image33.jpg)
 
 *Figure 3.4 (SB view): When the front of the rod reaches point Q in SA, SA records Q as the position of the rod’s front end.*
 
-![](../../images/image34.png)
+![](../../images/image34.jpg)
 
 *Figure 3.5 (SB view): Rod rear moves from SA point X to P*
 
@@ -1467,7 +1467,7 @@ $$
 
 The kinetic-energy term appears. So the first term $mc^2$ is an energy term existing in addition to kinetic energy. In this way, $p^0c$ is identified as total energy.
 
-![](../../images/Alice-e-mc2.png)
+![](../../images/Alice-e-mc2.jpg)
 
 ## References
 
@@ -1500,6 +1500,6 @@ Copyright(C) 2026 t-ishii66. All rights reserved.
 
 ---
 
-![](../../images/book-end.png)
+![](../../images/book-end.jpg)
 
 ## END

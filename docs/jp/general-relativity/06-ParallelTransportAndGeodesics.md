@@ -497,7 +497,7 @@ $$
 
 このとき、矢印の置かれた場所は変わる。しかし、矢印そのものの向きと長さは変わらない。「移動すること」と「矢印そのものが変化すること」は別なのである。
 
-![庭のテーブルで矢印を滑らせ、場所が変わっても向きと長さを保てることに目を輝かせるAliceとBob](../../../images/general-relativity/06/parallel-transport-in-garden.png)
+![庭のテーブルで矢印を滑らせ、場所が変わっても向きと長さを保てることに目を輝かせるAliceとBob](../../../images/general-relativity/06/parallel-transport-in-garden.jpg)
 
 では、「矢印そのものが変化していない」を、成分を使ってどう表せばよいだろうか。
 
@@ -914,7 +914,7 @@ $$
 
 同じ平面上の直線でも、極座標では $r$ と $\theta$ が一定の速さで変化するとは限らない。クリストッフェル記号を含む項が、座標基底の変化を補っている。
 
-![海辺のテーブルに描いた極座標の目盛りを横切る直線を見て、道筋は真っ直ぐのままだと発見するAliceとBob](../../../images/general-relativity/06/straight-path-in-polar-coordinates.png)
+![海辺のテーブルに描いた極座標の目盛りを横切る直線を見て、道筋は真っ直ぐのままだと発見するAliceとBob](../../../images/general-relativity/06/straight-path-in-polar-coordinates.jpg)
 
 ## 半径方向の直線
 
@@ -1015,7 +1015,7 @@ $$
 
 地上の座標から見ると、自由落下する物体の空間座標は加速して見える。
 
-![果樹園でボールを落とし、時間を追うと落下位置の間隔が広がる様子をワクワクしながら観察するAliceとBob](../../../images/general-relativity/06/free-fall-in-orchard.png)
+![果樹園でボールを落とし、時間を追うと落下位置の間隔が広がる様子をワクワクしながら観察するAliceとBob](../../../images/general-relativity/06/free-fall-in-orchard.jpg)
 
 しかし一般相対論では、物体に重力という力が加わって経路を曲げるというより、物体は時空の中を可能な限り真っ直ぐ進んでいると考える。
 

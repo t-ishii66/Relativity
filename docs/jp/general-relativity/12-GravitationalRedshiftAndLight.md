@@ -1,6 +1,6 @@
 # 重力赤方偏移と光の進み方
 
-![夕暮れの天文台で、時計を持つAliceと発光装置を調整するBobが、光の信号を送る実験を準備する](../../../images/general-relativity/12/alice-bob-light-signals.png)
+![夕暮れの天文台で、時計を持つAliceと発光装置を調整するBobが、光の信号を送る実験を準備する](../../../images/general-relativity/12/alice-bob-light-signals.jpg)
 
 *時計を見ながら光を送る準備をする Alice と Bob。送信の間隔は、遠くで受け取る人の時計ではどう読めるだろうか。*
 
@@ -289,7 +289,7 @@ $$
 
 ### 振動数が下がると、波長は長くなる
 
-![プリズムで分けた光の色をスクリーンで見比べるAliceとBob](../../../images/general-relativity/12/alice-bob-light-spectrum.png)
+![プリズムで分けた光の色をスクリーンで見比べるAliceとBob](../../../images/general-relativity/12/alice-bob-light-spectrum.jpg)
 
 *光の色を調べる Alice と Bob。図はプリズムによる分光のイメージであり、重力赤方偏移そのものを再現した実験ではない。*
 

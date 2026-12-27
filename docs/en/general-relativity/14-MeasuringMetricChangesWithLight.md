@@ -24,7 +24,7 @@ Bob: “Yes. But let’s decide which clock measures the time. If the light we s
 
 ## Measuring a Round Trip of Light with One Clock
 
-![Alice measures light making a round trip to a mirror with one clock while Bob watches beside her](../../../images/general-relativity/14/alice-bob-light-round-trip.png)
+![Alice measures light making a round trip to a mirror with one clock while Bob watches beside her](../../../images/general-relativity/14/alice-bob-light-round-trip.jpg)
 
 *The sending and receiving are measured with a single clock beside Alice. The outward and return paths are drawn with different colors and positions to make them easy to distinguish.*
 
@@ -270,7 +270,7 @@ The local speed of light is always $c$. By contrast, the round-trip times consid
 
 ## Reading the Time Difference as a Shift in the Light Wave
 
-![Alice and Bob observe interference fringes formed by the returning light](../../../images/general-relativity/14/alice-bob-interference.png)
+![Alice and Bob observe interference fringes formed by the returning light](../../../images/general-relativity/14/alice-bob-interference.jpg)
 
 *Alice holds a clock while Bob points to the interference fringes. This illustrates reading a small difference in round-trip times as brightness and darkness when the light is brought together.*
 
@@ -346,4 +346,4 @@ What a measuring device shows directly is a light signal. By calculating that si
 
 ---
 
-![Alice and Bob enjoying a picnic meal in the shade of a tree](../../../images/general-relativity/14/alice-bob-picnic.png)
+![Alice and Bob enjoying a picnic meal in the shade of a tree](../../../images/general-relativity/14/alice-bob-picnic.jpg)

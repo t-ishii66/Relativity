@@ -243,7 +243,7 @@ g_{\mu\nu}=\boldsymbol{e}_\mu\cdot\boldsymbol{e}_\nu
 }
 $$
 
-![Alice and Bob examining the lengths and angles of basis vectors in a greenhouse](../../../images/general-relativity/05/metric-in-greenhouse.png)
+![Alice and Bob examining the lengths and angles of basis vectors in a greenhouse](../../../images/general-relativity/05/metric-in-greenhouse.jpg)
 
 Calculating the inner products of the polar-coordinate basis vectors represented above using the Cartesian coordinate basis gives
 
@@ -588,7 +588,7 @@ $$
 }
 $$
 
-![Alice and Bob checking in a library how to add two equations and subtract one](../../../images/general-relativity/05/combining-equations-in-library.png)
+![Alice and Bob checking in a library how to add two equations and subtract one](../../../images/general-relativity/05/combining-equations-in-library.jpg)
 
 ## Raising the Index with the Inverse Metric
 
@@ -781,7 +781,7 @@ Bob: “Yes. The metric contains the lengths of the basis vectors and the angles
 
 ---
 
-![Alice and Bob confirming that the Christoffel symbols found from the basis and the metric agree at a fountain plaza](../../../images/general-relativity/05/polar-coordinates-at-fountain.png)
+![Alice and Bob confirming that the Christoffel symbols found from the basis and the metric agree at a fountain plaza](../../../images/general-relativity/05/polar-coordinates-at-fountain.jpg)
 
 ## What Was Assumed?
 

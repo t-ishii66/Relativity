@@ -74,7 +74,7 @@ $$
 
 ## 小さな箱に何が入ってくるか
 
-![自由落下する実験室で、浮かぶボールと時計を観察するAliceとBob](../../../images/general-relativity/08/alice-bob-free-fall.png)
+![自由落下する実験室で、浮かぶボールと時計を観察するAliceとBob](../../../images/general-relativity/08/alice-bob-free-fall.jpg)
 
 今説明した自由落下する観測者に合わせた局所慣性座標で、原点の周りに、ごく小さな仮想的な箱を考える。これは物質を閉じ込める壁ではなく、出入りを数えるために設けた境界である。箱の面を通して、粒子や光が出入りする。
 
@@ -321,7 +321,7 @@ Bob「運動量密度では運動量を足すけれど、流束では通過す�
 
 したがって、圧力は運動量流束として表される。
 
-![透明な気体模型を使い、粒子が壁へ運動量を渡す様子を調べるAliceとBob](../../../images/general-relativity/08/alice-bob-pressure.png)
+![透明な気体模型を使い、粒子が壁へ運動量を渡す様子を調べるAliceとBob](../../../images/general-relativity/08/alice-bob-pressure.jpg)
 
 例えば $T^{11}$ は、 $x$ 方向に垂直な面を通して、単位時間・単位面積あたりに受け渡される $x$ 方向の運動量である。ここでは、面に垂直な方向と、受け渡される運動量の方向が一致している。単位時間あたりの運動量の受け渡しは力なので、 $T^{11}$ は、その面を垂直に押す単位面積あたりの力、つまり圧力に対応する。
 
@@ -707,7 +707,7 @@ Bob「リッチテンソルの発散を取ると、ゼロではなく曲率ス�
 
 ## リッチテンソルをそのまま使えるか
 
-![図と計算ノートを広げ、保存則と曲率の関係を話し合うAliceとBob](../../../images/general-relativity/08/alice-bob-conservation.png)
+![図と計算ノートを広げ、保存則と曲率の関係を話し合うAliceとBob](../../../images/general-relativity/08/alice-bob-conservation.jpg)
 
 曲率側にも物質側にも、二つの下付き添字を持つテンソルがそろった。
 
@@ -921,7 +921,7 @@ $$
 
 ## 未知なのは計量
 
-![天文台で星を眺めながら、その周囲の時空を表す計量について考えるAliceとBob](../../../images/general-relativity/08/alice-bob-metric.png)
+![天文台で星を眺めながら、その周囲の時空を表す計量について考えるAliceとBob](../../../images/general-relativity/08/alice-bob-metric.jpg)
 
 アインシュタイン方程式
 
@@ -1237,7 +1237,7 @@ $$
 
 ## 付録：微分ビアンキ恒等式の導出
 
-![曲面模型の一点に注目し、その点で使う座標について考えるAliceとBob](../../../images/general-relativity/08/alice-bob-local-coordinates.png)
+![曲面模型の一点に注目し、その点で使う座標について考えるAliceとBob](../../../images/general-relativity/08/alice-bob-local-coordinates.jpg)
 
 本文で使った微分ビアンキ恒等式を、第7章のリーマン曲率テンソルの定義から導こう。添字を一つ上げた形で計算し、最後に計量で下げる。
 
@@ -1549,7 +1549,7 @@ $$
 
 ### ニュートンの重力ポテンシャル
 
-![果樹園でリンゴの落下を観察し、ニュートンの重力の計算と照らし合わせるAliceとBob](../../../images/general-relativity/08/alice-bob-newton.png)
+![果樹園でリンゴの落下を観察し、ニュートンの重力の計算と照らし合わせるAliceとBob](../../../images/general-relativity/08/alice-bob-newton.jpg)
 
 ニュートン力学の運動方程式は $ma^i=F^i$ である。これを、重力のポテンシャルを使って書き直してみよう。
 

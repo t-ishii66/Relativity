@@ -58,7 +58,7 @@ Bob: “I change position, so the spatial term remains too. First, let’s find 
 
 ## Quantities That Determine the Free-Fall Motion
 
-![Alice seeing Bob off from the platform in a falling-experiment capsule](../../../images/general-relativity/13/alice-bob-fall-capsule.png)
+![Alice seeing Bob off from the platform in a falling-experiment capsule](../../../images/general-relativity/13/alice-bob-fall-capsule.jpg)
 
 *Bob undertaking a falling experiment with a clock, and Alice seeing him off. An image for thinking about free fall.*
 
@@ -332,7 +332,7 @@ Therefore, the integral from the starting point to the horizon is finite, and Bo
 
 ## The Same Fall Drawn in $w$ Makes the Horizon Infinitely Far Away
 
-![Alice looking up at a long coordinate scroll and Bob looking at the clock in his hand](../../../images/general-relativity/13/alice-bob-coordinate-scroll.png)
+![Alice looking up at a long coordinate scroll and Bob looking at the clock in his hand](../../../images/general-relativity/13/alice-bob-coordinate-scroll.jpg)
 
 *A canvas extending without end, and a clock advancing in hand. An image representing the difference between coordinate time and proper time.*
 
@@ -371,7 +371,7 @@ Bob: “Right. The proper time measured by my clock is finite all the way to the
 
 ## At What Intervals Does Light from Falling Bob Arrive?
 
-![Alice and Bob checking the blinking of the light emitter before departure](../../../images/general-relativity/13/alice-bob-pulse-check.png)
+![Alice and Bob checking the blinking of the light emitter before departure](../../../images/general-relativity/13/alice-bob-pulse-check.jpg)
 
 *The two of them checking the blinking before departure. At what intervals will the light sent during the fall reach distant Charlie?*
 

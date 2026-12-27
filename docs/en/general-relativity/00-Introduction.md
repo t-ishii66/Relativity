@@ -2,7 +2,7 @@
 
 ## From Tensors to Measuring Spacetime
 
-![Alice and Bob pursuing the mysteries of curved spacetime](../../../images/general-relativity/00/general-relativity-cover-v2.png)
+![Alice and Bob pursuing the mysteries of curved spacetime](../../../images/general-relativity/00/general-relativity-cover-v2.jpg)
 
 *Coordinates, metrics, and curvature—Alice and Bob explore what lies beyond the equations used to describe spacetime*
 

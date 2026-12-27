@@ -24,7 +24,7 @@ Here we consider a static spacetime outside a non-rotating, spherically symmetri
 
 ## Starting from Ten Components
 
-![Alice and Bob look at a model of a round star at an observatory and confirm that it looks the same even when they change their orientation](../../../images/general-relativity/09/alice-bob-spherical-symmetry.png)
+![Alice and Bob look at a model of a round star at an observatory and confirm that it looks the same even when they change their orientation](../../../images/general-relativity/09/alice-bob-spherical-symmetry.jpg)
 
 For a spherically symmetric situation, it is convenient to use two angles. Let the time coordinate be $w=ct$, let $u$ be a coordinate distinguishing the spheres, and let the angles be $\theta,\phi$.
 
@@ -181,7 +181,7 @@ $$
 
 ## Determining the Angular Metric
 
-![Alice and Bob rotate an arrow on a tangent plane placed at one point of a sphere model and check the relationship between the two directions](../../../images/general-relativity/09/alice-bob-tangent-rotation.png)
+![Alice and Bob rotate an arrow on a tangent plane placed at one point of a sphere model and check the relationship between the two directions](../../../images/general-relativity/09/alice-bob-tangent-rotation.jpg)
 
 The line element of a sphere of radius $a$ used in Chapter 7 was
 
@@ -321,7 +321,7 @@ $$
 
 ## Determining the Radius from the Area of a Sphere
 
-![Alice and Bob use a sphere model divided by parallels and meridians to examine the two sides and area of a small patch](../../../images/general-relativity/09/alice-bob-sphere-area.png)
+![Alice and Bob use a sphere model divided by parallels and meridians to examine the two sides and area of a small patch](../../../images/general-relativity/09/alice-bob-sphere-area.jpg)
 
 First, let us find the area of one sphere. The current $u$ is a marker distinguishing spheres, and its value alone does not tell us the area of a sphere. The metric, on the other hand, connects small differences in the angular coordinates $d\theta,d\phi$ to actual lengths measured along the sphere. Thus, using the metric, we can find the side lengths of small patches into which the sphere is divided, and add their areas to find the area of the whole sphere.
 
@@ -423,7 +423,7 @@ is obtained. Only the two functions $A(r),B(r)$ remain unknown.
 
 ## r Is Not Necessarily a Distance Measured from the Center
 
-![Alice and Bob place a ruler and a clock beside a diagram of concentric circles and discuss the difference between coordinate markings and actual measurements](../../../images/general-relativity/09/alice-bob-coordinates-measurement.png)
+![Alice and Bob place a ruler and a clock beside a diagram of concentric circles and discuss the difference between coordinate markings and actual measurements](../../../images/general-relativity/09/alice-bob-coordinates-measurement.jpg)
 
 The $r$ introduced here is used as a coordinate for drawing events in spacetime. Imagine the canvas on which the diagram is drawn: $r$ is a scale specifying “which sphere.” Then $\theta,\phi$ specify a position on that sphere, and $w$ specifies the time, allowing us to mark a point on the canvas corresponding to one event.
 

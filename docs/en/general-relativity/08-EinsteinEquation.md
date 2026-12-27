@@ -74,7 +74,7 @@ The freely falling observer used from here on measures the state of matter at a 
 
 ## What Enters a Small Box
 
-![Alice and Bob observe a floating ball and a clock in a freely falling laboratory](../../../images/general-relativity/08/alice-bob-free-fall.png)
+![Alice and Bob observe a floating ball and a clock in a freely falling laboratory](../../../images/general-relativity/08/alice-bob-free-fall.jpg)
 
 In the local inertial coordinates adapted to the freely falling observer just described, consider a very small imaginary box around the origin. It is not a wall that confines matter, but a boundary introduced to count what enters and leaves. Particles and light can cross its surfaces in either direction.
 
@@ -320,7 +320,7 @@ When a molecule hits a wall and bounces back, its momentum changes. The correspo
 
 Pressure is therefore represented as momentum flux.
 
-![Alice and Bob use a transparent gas model to examine particles transferring momentum to a wall](../../../images/general-relativity/08/alice-bob-pressure.png)
+![Alice and Bob use a transparent gas model to examine particles transferring momentum to a wall](../../../images/general-relativity/08/alice-bob-pressure.jpg)
 
 For example, $T^{11}$ is the $x$-direction momentum transferred through a surface perpendicular to the $x$ direction per unit time and unit area. Here the direction perpendicular to the surface is the same as the direction of the transferred momentum. Since momentum transfer per unit time is force, $T^{11}$ corresponds to the force per unit area pushing normally on that surface: pressure.
 
@@ -698,7 +698,7 @@ Bob: “We found that taking the divergence of the Ricci tensor leaves a derivat
 
 ## Can We Use the Ricci Tensor as It Is?
 
-![Alice and Bob spread out diagrams and calculation notes while discussing the relation between conservation laws and curvature](../../../images/general-relativity/08/alice-bob-conservation.png)
+![Alice and Bob spread out diagrams and calculation notes while discussing the relation between conservation laws and curvature](../../../images/general-relativity/08/alice-bob-conservation.jpg)
 
 Both the curvature side and the matter side now have tensors with two lower indices.
 
@@ -909,7 +909,7 @@ The sphere example in Chapter 7 was two-dimensional. We must not carry its singl
 
 ## The Metric Is the Unknown
 
-![Alice and Bob observe a star at an observatory while considering the metric that describes spacetime around it](../../../images/general-relativity/08/alice-bob-metric.png)
+![Alice and Bob observe a star at an observatory while considering the metric that describes spacetime around it](../../../images/general-relativity/08/alice-bob-metric.jpg)
 
 For the Einstein equation
 
@@ -1219,7 +1219,7 @@ This proves the symmetry of the Ricci tensor used in the main text.
 
 ## Appendix: Derivation of the Differential Bianchi Identity
 
-![Alice and Bob focus on one point of a curved-surface model and consider the coordinates used at that point](../../../images/general-relativity/08/alice-bob-local-coordinates.png)
+![Alice and Bob focus on one point of a curved-surface model and consider the coordinates used at that point](../../../images/general-relativity/08/alice-bob-local-coordinates.jpg)
 
 Let us derive the differential Bianchi identity used in the main text from the definition of the Riemann curvature tensor in Chapter 7. We calculate with one index raised, then lower it with the metric at the end.
 
@@ -1527,7 +1527,7 @@ Consider a weak, time-independent gravitational field. Assume that objects and t
 
 ### Newtonian Gravitational Potential
 
-![Alice and Bob observe falling apples in an orchard and compare them with a Newtonian gravity calculation](../../../images/general-relativity/08/alice-bob-newton.png)
+![Alice and Bob observe falling apples in an orchard and compare them with a Newtonian gravity calculation](../../../images/general-relativity/08/alice-bob-newton.jpg)
 
 The equation of motion in Newtonian mechanics is $ma^i=F^i$. Let us rewrite it using the gravitational potential.
 

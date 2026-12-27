@@ -1,6 +1,6 @@
 # 自由落下のイラスト：Aliceの身長調整
 
-組み込み image_gen で free-fall-in-orchard.png を編集し、同じパスに保存。第02章の tensor-same-equation-form.webp を背丈の参考に使用。
+組み込み image_gen で free-fall-in-orchard.jpg を編集し、同じパスに保存。第02章の tensor-same-equation-form.webp を背丈の参考に使用。
 
 ## 編集プロンプト
 

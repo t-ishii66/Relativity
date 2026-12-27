@@ -668,7 +668,7 @@ a^2d\theta^2
 a^2\sin^2\theta\thinspace d\phi^2
 $$
 
-![A diagram dividing a small movement on a sphere into the polar-angle and azimuthal-angle directions](../../../images/general-relativity/07/sphere-line-element.png)
+![A diagram dividing a small movement on a sphere into the polar-angle and azimuthal-angle directions](../../../images/general-relativity/07/sphere-line-element.jpg)
 
 The metric components are
 

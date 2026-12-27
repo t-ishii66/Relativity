@@ -29,7 +29,7 @@ Bob「計量を微分して接続を作り、接続からリッチテンソル�
 
 ## 計量のどの成分が変化するか
 
-![庭の机に球面模型とノートを広げ、計量からの計算に取り組むAliceとBob](../../../images/general-relativity/10/alice-bob-start-calculation.png)
+![庭の机に球面模型とノートを広げ、計量からの計算に取り組むAliceとBob](../../../images/general-relativity/10/alice-bob-start-calculation.jpg)
 
 座標の順序を $(w,r,\theta,\phi)$ とすると、計量と逆計量は、
 
@@ -365,7 +365,7 @@ $$
 
 ## 二つの式から AB を求める
 
-![二冊のノートを見比べ、二つの式を組み合わせる手掛かりに気づくAliceとBob](../../../images/general-relativity/10/alice-bob-combine-equations.png)
+![二冊のノートを見比べ、二つの式を組み合わせる手掛かりに気づくAliceとBob](../../../images/general-relativity/10/alice-bob-combine-equations.jpg)
 
 ---
 
@@ -526,7 +526,7 @@ $$
 
 ## 使っていない方程式も確かめる
 
-![計算用紙を順に並べ、求めた解を一緒に確かめるAliceとBob](../../../images/general-relativity/10/alice-bob-check-solution.png)
+![計算用紙を順に並べ、求めた解を一緒に確かめるAliceとBob](../../../images/general-relativity/10/alice-bob-check-solution.jpg)
 
 二つの式を足して得た条件だけでは、それぞれがゼロになるとは限らない。求めた関数を、もとの方程式へ戻して確認しよう。
 
@@ -685,7 +685,7 @@ $$
 
 ## シュヴァルツシルト解
 
-![天文台で星の模型を囲み、その外側の時空を表す解が求まったことを喜ぶAliceとBob](../../../images/general-relativity/10/alice-bob-schwarzschild-discovery.png)
+![天文台で星の模型を囲み、その外側の時空を表す解が求まったことを喜ぶAliceとBob](../../../images/general-relativity/10/alice-bob-schwarzschild-discovery.jpg)
 
 長さ、
 
@@ -735,7 +735,7 @@ $$
 
 ## 解を時計と物差しへつなぐ
 
-![座標の図と時計・物差しを見比べ、求めた計量を測定につなげて考えるAliceとBob](../../../images/general-relativity/10/alice-bob-read-measurements.png)
+![座標の図と時計・物差しを見比べ、求めた計量を測定につなげて考えるAliceとBob](../../../images/general-relativity/10/alice-bob-read-measurements.jpg)
 
 第9章で求めた、静止する時計と動径方向の物差しの式に、 $A,B$ を代入してみよう。
 

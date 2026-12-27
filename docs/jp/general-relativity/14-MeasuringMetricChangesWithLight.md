@@ -24,7 +24,7 @@ Bob「うん。ただ、どの時計で時間を測るのかを決めよう。�
 
 ## 一つの時計で、光の往復を測る
 
-![鏡を往復する光を一つの時計で測るAliceと、隣で観察するBob](../../../images/general-relativity/14/alice-bob-light-round-trip.png)
+![鏡を往復する光を一つの時計で測るAliceと、隣で観察するBob](../../../images/general-relativity/14/alice-bob-light-round-trip.jpg)
 
 *送信と受信を、Alice の手元にある一つの時計で測る。往路と復路は見分けやすいように色と位置を分けて描いている。*
 
@@ -276,7 +276,7 @@ $$
 
 ## 時間差を、光の波のずれとして読む
 
-![戻った光が作る干渉縞を観察するAliceとBob](../../../images/general-relativity/14/alice-bob-interference.png)
+![戻った光が作る干渉縞を観察するAliceとBob](../../../images/general-relativity/14/alice-bob-interference.jpg)
 
 *時計を手にする Alice と、干渉縞を指す Bob。小さな往復時間の差を、光を重ねたときの明暗として読み取るイメージ。*
 
@@ -352,4 +352,4 @@ Bob「うん。光が何回振動するぶんずれたか、という形で読�
 
 ---
 
-![木陰でピクニックの食事を楽しむAliceとBob](../../../images/general-relativity/14/alice-bob-picnic.png)
+![木陰でピクニックの食事を楽しむAliceとBob](../../../images/general-relativity/14/alice-bob-picnic.jpg)

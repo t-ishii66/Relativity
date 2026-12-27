@@ -263,7 +263,7 @@ $$
 
 と読める。
 
-![温室で基底の長さと角度を調べるAliceとBob](../../../images/general-relativity/05/metric-in-greenhouse.png)
+![温室で基底の長さと角度を調べるAliceとBob](../../../images/general-relativity/05/metric-in-greenhouse.jpg)
 
 上で直交座標基底を使って表した極座標基底の内積を計算すると、
 
@@ -612,7 +612,7 @@ $$
 
 を得る。
 
-![図書室で二本の式を足して一本を引く仕組みを確かめるAliceとBob](../../../images/general-relativity/05/combining-equations-in-library.png)
+![図書室で二本の式を足して一本を引く仕組みを確かめるAliceとBob](../../../images/general-relativity/05/combining-equations-in-library.jpg)
 
 ## 逆計量で添字を上げる
 
@@ -813,7 +813,7 @@ Bob「うん。計量には基底の長さと角度が入っているから、�
 
 ---
 
-![噴水広場で基底と計量から求めたクリストッフェル記号の一致を確かめるAliceとBob](../../../images/general-relativity/05/polar-coordinates-at-fountain.png)
+![噴水広場で基底と計量から求めたクリストッフェル記号の一致を確かめるAliceとBob](../../../images/general-relativity/05/polar-coordinates-at-fountain.jpg)
 
 ## 何を仮定していたのか
 

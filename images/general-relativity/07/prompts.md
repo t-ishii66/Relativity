@@ -1,6 +1,6 @@
 # 第07章 イラスト生成プロンプト
 
-生成方法：組み込み image_gen。第06章の parallel-transport-in-garden.png と第05章の combining-equations-in-library.png を人物・画風の参考に使用。生成後に WebP（品質82）へ変換。
+生成方法：組み込み image_gen。第06章の parallel-transport-in-garden.jpg と第05章の combining-equations-in-library.jpg を人物・画風の参考に使用。生成後に WebP（品質82）へ変換。
 
 ## globe-discovery.webp
 

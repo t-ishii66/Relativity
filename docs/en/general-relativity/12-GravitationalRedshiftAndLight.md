@@ -1,6 +1,6 @@
 # Gravitational Redshift and the Propagation of Light
 
-![At an observatory at dusk, Alice holds a clock while Bob adjusts a light-emitting device as they prepare an experiment to send light signals](../../../images/general-relativity/12/alice-bob-light-signals.png)
+![At an observatory at dusk, Alice holds a clock while Bob adjusts a light-emitting device as they prepare an experiment to send light signals](../../../images/general-relativity/12/alice-bob-light-signals.jpg)
 
 *Alice and Bob prepare to send light while watching a clock. How will the interval between transmissions read on the clock of someone receiving them far away?*
 
@@ -287,7 +287,7 @@ When the coordinate differences $dr,dw$ are converted into the ruler and clock r
 
 ### As Frequency Decreases, Wavelength Increases
 
-![Alice and Bob compare the colors of light separated by a prism on a screen](../../../images/general-relativity/12/alice-bob-light-spectrum.png)
+![Alice and Bob compare the colors of light separated by a prism on a screen](../../../images/general-relativity/12/alice-bob-light-spectrum.jpg)
 
 *Alice and Bob examine the colors of light. The figure illustrates dispersion by a prism and is not an experiment reproducing gravitational redshift itself.*
 

@@ -5,7 +5,7 @@ keywords: "相対性理論, 特殊相対性理論, 一般相対性理論, アイ
 lang: ja
 ---
 
-![特殊相対論・一般相対論の思考実験を描いたイラスト](images/github-top.png)
+![特殊相対論・一般相対論の思考実験を描いたイラスト](images/github-top.jpg)
 
 # Making Sense of Relativity
 
@@ -57,9 +57,9 @@ Last updated: 2026-10-26
 
 息抜きの相対論マンガです。
 
-- 第1話: [manga-1.png](./images/manga-1.png)
-- 第2話: [manga-2.png](./images/manga-2.png)
-- 第3話: [manga-3.png](./images/manga-3.png)
+- 第1話: [manga-1.jpg](./images/manga-1.jpg)
+- 第2話: [manga-2.jpg](./images/manga-2.jpg)
+- 第3話: [manga-3.jpg](./images/manga-3.jpg)
 
 ## お問い合わせ
 

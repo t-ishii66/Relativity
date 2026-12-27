@@ -29,7 +29,7 @@ Bob: “Let’s differentiate the metric to construct the connection, and calcul
 
 ## Which Components of the Metric Change
 
-![Alice and Bob working on calculations from the metric, with a spherical model and notebooks spread across a garden table](../../../images/general-relativity/10/alice-bob-start-calculation.png)
+![Alice and Bob working on calculations from the metric, with a spherical model and notebooks spread across a garden table](../../../images/general-relativity/10/alice-bob-start-calculation.jpg)
 
 Taking the coordinate order to be $(w,r,\theta,\phi)$, the metric and inverse metric are
 
@@ -351,7 +351,7 @@ $$
 
 ## Finding AB from the Two Equations
 
-![Alice and Bob comparing two notebooks and noticing a clue for combining the two equations](../../../images/general-relativity/10/alice-bob-combine-equations.png)
+![Alice and Bob comparing two notebooks and noticing a clue for combining the two equations](../../../images/general-relativity/10/alice-bob-combine-equations.jpg)
 
 ---
 
@@ -510,7 +510,7 @@ At this stage, neither the value nor the sign of $\ell$ has been determined. Sin
 
 ## Checking the Equations We Have Not Used
 
-![Alice and Bob arranging calculation sheets in order and checking the solution they found together](../../../images/general-relativity/10/alice-bob-check-solution.png)
+![Alice and Bob arranging calculation sheets in order and checking the solution they found together](../../../images/general-relativity/10/alice-bob-check-solution.jpg)
 
 The condition obtained by adding two equations does not by itself guarantee that each one is zero. Let us substitute the functions we found back into the original equations and check.
 
@@ -667,7 +667,7 @@ We used the Newtonian approximation to determine the meaning of the integration 
 
 ## The Schwarzschild Solution
 
-![Alice and Bob celebrating at an observatory, surrounded by a model of a star, now that they have found the solution describing the spacetime outside it](../../../images/general-relativity/10/alice-bob-schwarzschild-discovery.png)
+![Alice and Bob celebrating at an observatory, surrounded by a model of a star, now that they have found the solution describing the spacetime outside it](../../../images/general-relativity/10/alice-bob-schwarzschild-discovery.jpg)
 
 The length
 
@@ -717,7 +717,7 @@ Even when $M\ne0$, the metric approaches this form sufficiently far away.
 
 ## Connecting the Solution to Clocks and Rulers
 
-![Alice and Bob comparing a coordinate diagram with a clock and ruler, thinking about how to connect the metric they found to measurements](../../../images/general-relativity/10/alice-bob-read-measurements.png)
+![Alice and Bob comparing a coordinate diagram with a clock and ruler, thinking about how to connect the metric they found to measurements](../../../images/general-relativity/10/alice-bob-read-measurements.jpg)
 
 Let us substitute $A,B$ into the formulas for a stationary clock and a ruler in the radial direction found in Chapter 9.
 

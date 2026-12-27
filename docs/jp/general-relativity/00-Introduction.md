@@ -2,7 +2,7 @@
 
 ## テンソルから時空の測定まで
 
-![曲がった時空の謎を追いかけるAliceとBob](../../../images/general-relativity/00/general-relativity-cover-v2.png)
+![曲がった時空の謎を追いかけるAliceとBob](../../../images/general-relativity/00/general-relativity-cover-v2.jpg)
 
 *座標、計量、曲率――AliceとBobは、時空を記述する式の向こうに何が見えるのかを追いかける*
 

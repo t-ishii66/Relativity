@@ -28,7 +28,7 @@
     </linearGradient>
   </defs>
 
-  <image xlink:href="book-cover3.png" x="0" y="0" width="1024" height="1536" preserveAspectRatio="none"/>
+  <image xlink:href="book-cover3.jpg" x="0" y="0" width="1024" height="1536" preserveAspectRatio="none"/>
   <rect x="0" y="920" width="1024" height="616" fill="url(#lowerShade)"/>
 
   <g transform="translate(512 1135)">

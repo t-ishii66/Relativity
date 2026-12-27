@@ -58,7 +58,7 @@ Bob「僕は場所を変えるから、空間方向の項も残るよ。まず�
 
 ## 自由落下の運動を決める量
 
-![落下実験カプセルのBobを足場から見送るAlice](../../../images/general-relativity/13/alice-bob-fall-capsule.png)
+![落下実験カプセルのBobを足場から見送るAlice](../../../images/general-relativity/13/alice-bob-fall-capsule.jpg)
 
 *時計を持って落下実験に臨む Bob と、見送る Alice。自由落下を考えるためのイメージ。*
 
@@ -336,7 +336,7 @@ $$
 
 ## 同じ落下を w で描くと、地平面は無限に先になる
 
-![長く延びる座標の巻紙を見上げるAliceと手元の時計を見るBob](../../../images/general-relativity/13/alice-bob-coordinate-scroll.png)
+![長く延びる座標の巻紙を見上げるAliceと手元の時計を見るBob](../../../images/general-relativity/13/alice-bob-coordinate-scroll.jpg)
 
 *どこまでも延びるキャンバスと、手元で進む時計。座標時と固有時の違いを表すイメージ。*
 
@@ -375,7 +375,7 @@ Bob「そう。僕の時計が刻む固有時は、地平面まで有限なん�
 
 ## 落下する Bob からの光は、どの間隔で届くか
 
-![出発前に発光装置の点滅を確かめるAliceとBob](../../../images/general-relativity/13/alice-bob-pulse-check.png)
+![出発前に発光装置の点滅を確かめるAliceとBob](../../../images/general-relativity/13/alice-bob-pulse-check.jpg)
 
 *出発前に点滅を確かめる二人。落下中に送った光は、遠方の Charlie にどの間隔で届くだろうか。*
 
